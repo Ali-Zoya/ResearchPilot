@@ -1,0 +1,33 @@
+# ResearchPilot .gitignore
+
+# Environment & Secrets
+.env
+*.env
+*.key
+*.token
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases and uploads (don't commit raw user documents or persistent DB)
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+data/documents/*
+!data/documents/sample_*.pdf
+!data/documents/.gitkeep
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db

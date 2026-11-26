@@ -1,0 +1,41 @@
+{
+  "benchmark_name": "ResearchPilot Ground Truth Evaluation Benchmark",
+  "description": "Evaluation dataset containing sample research questions, target documents, expected page numbers, and key factual keywords for measuring retrieval accuracy.",
+  "samples": [
+    {
+      "query_id": "q1",
+      "question": "What is the primary objective of Retrieval-Augmented Generation?",
+      "expected_document": "sample_rag_primer.pdf",
+      "expected_pages": [1],
+      "key_phrases": ["grounding", "external knowledge", "hallucination", "retrieval"]
+    },
+    {
+      "query_id": "q2",
+      "question": "How does sentence-transformers generate dense vector embeddings?",
+      "expected_document": "sample_rag_primer.pdf",
+      "expected_pages": [2],
+      "key_phrases": ["MiniLM", "cosine similarity", "dense vectors", "hyperspace"]
+    },
+    {
+      "query_id": "q3",
+      "question": "Why is text chunking with overlap necessary for vector databases?",
+      "expected_document": "sample_rag_primer.pdf",
+      "expected_pages": [2, 3],
+      "key_phrases": ["context fragmentation", "sliding window", "boundary continuity", "overlap"]
+    },
+    {
+      "query_id": "q4",
+      "question": "What role does ChromaDB play in the ResearchPilot architecture?",
+      "expected_document": "sample_rag_primer.pdf",
+      "expected_pages": [3],
+      "key_phrases": ["persistent local storage", "HNSW", "cosine distance", "metadata filtering"]
+    },
+    {
+      "query_id": "q5",
+      "question": "What happens when an uploaded PDF is a scanned image without digitized text?",
+      "expected_document": "sample_rag_primer.pdf",
+      "expected_pages": [4],
+      "key_phrases": ["scanned", "OCR", "unreadable", "empty pages"]
+    }
+  ]
+}

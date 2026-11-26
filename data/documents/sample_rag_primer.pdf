@@ -1,0 +1,133 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 3 0 R /Outlines 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Outlines /Count 0 >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+5 0 obj
+<< /Length 929 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+16 TL
+/F1 16 Tf (Foundations of Retrieval-Augmented Generation \(RAG\)) Tj /F1 12 Tf T*
+() Tj T*
+(Retrieval-Augmented Generation \(RAG\) is an architectural pattern in modern) Tj T*
+(artificial intelligence that enhances Large Language Models \(LLMs\) by retrieving) Tj T*
+(relevant factual information from external knowledge bases before generating) Tj T*
+(a response. The primary objective of RAG is context-grounding, mitigating factual) Tj T*
+(hallucinations, and enabling models to access proprietary or rapidly evolving) Tj T*
+(domain knowledge without requiring continuous retraining or fine-tuning.) Tj T*
+() Tj T*
+(Standard parametric language models often suffer from hallucinations when) Tj T*
+(queried on niche domains or specific documents. RAG introduces an external) Tj T*
+(non-parametric memory system that supplies relevant evidence directly into) Tj T*
+(the LLM context prompt.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+7 0 obj
+<< /Length 1102 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+16 TL
+/F1 16 Tf (Dense Vector Embeddings and Semantic Representations) Tj /F1 12 Tf T*
+() Tj T*
+(Dense vector embeddings represent textual passages as high-dimensional continuous) Tj T*
+(vectors in hyperspace, typically using transformer architectures such as) Tj T*
+(sentence-transformers and all-MiniLM-L6-v2. Unlike traditional lexical search) Tj T*
+(methods that rely solely on exact string matches, dense embeddings capture) Tj T*
+(deep semantic relationships, synonyms, and conceptual intent. In this vector) Tj T*
+(space, cosine similarity measures the directional alignment between two vectors,) Tj T*
+(where a cosine distance near 0 indicates near identity.) Tj T*
+() Tj T*
+(Text chunking is the process of breaking long documents into manageable segments.) Tj T*
+(Without chunking, entire documents would dilute semantic vector representations and) Tj T*
+(exceed token context limits. Text chunking with overlap \(such as a 100-character) Tj T*
+(sliding window\) preserves sentence continuity across chunk boundaries, preventing) Tj T*
+(context fragmentation.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+9 0 obj
+<< /Length 908 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+16 TL
+/F1 16 Tf (Vector Databases and Persistent Retrieval with ChromaDB) Tj /F1 12 Tf T*
+() Tj T*
+(ChromaDB acts as the persistent local storage vector database in the ResearchPilot) Tj T*
+(architecture. It provides an embedded, developer-friendly vector indexing engine) Tj T*
+(utilizing Hierarchical Navigable Small World \(HNSW\) graphs for approximate nearest) Tj T*
+(neighbor \(ANN\) search. ChromaDB allows document metadata filtering, cosine) Tj T*
+(distance calculations, and persistent on-disk storage across application restarts.) Tj T*
+() Tj T*
+(When a user submits a query, it is vectorized using the exact same sentence-transformers) Tj T*
+(model. ChromaDB performs an HNSW cosine search to return the top-K nearest chunk) Tj T*
+(vectors. A similarity threshold check then discards weak matches to prevent) Tj T*
+(misleading context from reaching the generator.) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Contents 11 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+11 0 obj
+<< /Length 780 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+16 TL
+/F1 16 Tf (Document Ingestion Safeguards and Unreadable Files) Tj /F1 12 Tf T*
+() Tj T*
+(The document ingestion pipeline validates PDF files, checking file size limits) Tj T*
+(and cryptographic hashes. PyPDF extracts text page by page, tracking exact page) Tj T*
+(numbers and document names for citations.) Tj T*
+() Tj T*
+(What happens when an uploaded PDF is a scanned image without digitized text?) Tj T*
+(When a PDF contains only scanned raster images or no extractable digital text,) Tj T*
+(the system flags the file as scanned. Optical Character Recognition \(OCR\) is not) Tj T*
+(supported in the initial version, and ResearchPilot alerts the user with an explicit) Tj T*
+(warning rather than silently failing or hallucinating answers.) Tj T*
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000080 00000 n 
+0000000126 00000 n 
+0000000202 00000 n 
+0000000377 00000 n 
+0000001357 00000 n 
+0000001532 00000 n 
+0000002686 00000 n 
+0000002861 00000 n 
+0000003820 00000 n 
+0000003997 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4829
+%%EOF
